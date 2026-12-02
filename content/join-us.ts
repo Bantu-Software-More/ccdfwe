@@ -40,17 +40,25 @@ export const joinUsContent = {
   },
   howToJoin: {
     title: "How to Get Involved",
-    text: "Interested in joining the Congolese community of Dallas-Fort Worth? Reach out to us directly and we will welcome you into the CCDFWE family.",
+    text: "Join the Congolese community of Dallas-Fort Worth by completing the membership form below and paying your monthly dues securely through Zeffy.",
     steps: [
-      { step: "1", title: "Contact Us", description: "Reach out via email or phone to express your interest in joining CCDFWE." },
-      { step: "2", title: "Meet the Community", description: "We will invite you to a welcome gathering or cultural event to meet fellow members." },
-      { step: "3", title: "Become a Member", description: "Complete the membership form and officially join the CCDFWE family." },
+      { step: "1", title: "Register Online", description: "Complete the membership form below to join the CCDFWE family." },
+      { step: "2", title: "Pay Your Dues", description: "Use Zeffy to securely pay your monthly membership dues." },
+      { step: "3", title: "Meet the Community", description: "Connect with fellow members at a welcome gathering or cultural event." },
       { step: "4", title: "Get Involved", description: "Start participating in cultural events, community programs, and our mission." },
     ],
   },
+  membership: {
+    title: "Membership Registration & Monthly Dues",
+    text: "New and returning members can use this form to register or pay their monthly membership dues.",
+    embedUrl: "https://www.zeffy.com/embed/ticketing/ccdfwes-memberships-statutaire",
+    formUrl: "https://www.zeffy.com/en-US/ticketing/ccdfwes-memberships-statutaire",
+    fallbackText: "Having trouble with the form?",
+    linkLabel: "Open the membership form on Zeffy",
+  },
   cta: {
     title: "Ready to Join?",
-    text: "Contact us today to start your journey with the Congolese community of Dallas-Fort Worth.",
-    button: { label: "Contact Us", href: "/contact" },
+    text: "Register and pay your membership dues to start your journey with the Congolese community of Dallas-Fort Worth.",
+    button: { label: "Become a Member", href: "#membership" },
   },
 };

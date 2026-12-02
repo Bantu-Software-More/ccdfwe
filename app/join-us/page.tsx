@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function JoinUsPage() {
-  const { hero, whyJoin, expectations, howToJoin, cta } = joinUsContent;
+  const { hero, whyJoin, expectations, howToJoin, membership, cta } = joinUsContent;
 
   return (
     <>
@@ -60,6 +60,34 @@ export default function JoinUsPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Membership Registration */}
+      <section id="membership" className="py-16 px-4 bg-emerald-50 scroll-mt-24">
+        <div className="max-w-5xl mx-auto">
+          <SectionTitle title={membership.title} />
+          <p className="text-center text-gray-600 text-lg mb-8">{membership.text}</p>
+          <div className="bg-white rounded-2xl overflow-hidden shadow-sm border border-emerald-100">
+            <iframe
+              src={membership.embedUrl}
+              title="CCDFWE membership registration and monthly dues — powered by Zeffy"
+              className="block w-full h-[1000px] sm:h-[900px] border-0"
+              allow="payment"
+              loading="lazy"
+            />
+          </div>
+          <p className="text-center text-gray-600 mt-6">
+            {membership.fallbackText}{" "}
+            <a
+              href={membership.formUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-emerald-700 font-semibold underline hover:text-emerald-800"
+            >
+              {membership.linkLabel}
+            </a>
+          </p>
         </div>
       </section>
 
